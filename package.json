@@ -1,0 +1,21 @@
+{
+  "name": "sass2-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "sass2 ./sass/index.scss ./css/style.css" 
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ringo467/sass2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ringo467/sass2/issues"
+  },
+  "homepage": "https://github.com/ringo467/sass2#readme"
+}
