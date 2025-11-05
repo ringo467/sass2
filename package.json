@@ -1,11 +1,10 @@
 {
-  "name": "sass2-app",
+  "name": "sass2",
   "version": "1.0.0",
-  "description": "",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "sass2 ./sass/index.scss ./css/style.css --watch" 
+    "start": "sass ./sass/index.scss ./css/style.css"
   },
   "repository": {
     "type": "git",
@@ -17,5 +16,9 @@
   "bugs": {
     "url": "https://github.com/ringo467/sass2/issues"
   },
-  "homepage": "https://github.com/ringo467/sass2#readme"
+  "homepage": "https://github.com/ringo467/sass2#readme",
+  "description": "",
+  "devDependencies": {
+    "sass": "^1.93.3"
+  }
 }
